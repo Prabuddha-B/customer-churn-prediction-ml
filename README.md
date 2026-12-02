@@ -1,6 +1,6 @@
 # Bank Customer Churn Prediction (XGBoost & Keras MLP)
 
-&lt;a href=&quot;https://www.google.com/search?q=https://colab.research.google.com/github/Prabuddha-B/customer-churn-prediction-ml/blob/main/Notebook/customer\_churn\_prediction.ipynb&quot;&gt;&lt;img src=&quot;https://colab.research.google.com/assets/colab-badge.svg&quot; alt=&quot;Open In Colab&quot;/&gt;&lt;/a&gt;
+<a href="https://colab.research.google.com/github/Prabuddha-B/customer-churn-prediction-ml/blob/main/Notebook/customer_churn_prediction.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
 An end-to-end machine learning pipeline predicting bank customer churn across **10,000 customer records** (`79.62%` retained vs. `20.38%` churned), comparing **XGBoost** and a **Keras Multilayer Perceptron (MLP)** with data leakage elimination, class-imbalance handling (`SMOTE` vs. `scale_pos_weight`), and `RandomizedSearchCV` hyperparameter optimization.
 
@@ -53,19 +53,22 @@ RandomizedSearchCV (cv=3, scoring="f1") ──► Tuned XGBoost (ROC-AUC: 0.8687
 
 Top predictive features from the Tuned XGBoost model: **`NumOfProducts`** (`0.2019`), **`IsActiveMember`** (`0.1192`), **`Age`** (`0.1120`), **`Geography_Germany`** (`0.0764`), and **`Balance`** (`0.0543`).
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;Model Performance Comparison&lt;/b&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;ROC Curve (Tuned XGBoost)&lt;/b&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;img src=&quot;Outputs/Model%20Comparison%20Bar%20Chart.png&quot; alt=&quot;Model Comparison Bar Chart&quot; width=&quot;100%&quot;/&gt;&lt;/td&gt;
-    &lt;td&gt;&lt;img src=&quot;Outputs/ROC%20Curve.png&quot; alt=&quot;ROC Curve - Tuned XGBoost&quot; width=&quot;100%&quot;/&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td colspan=&quot;2&quot; align=&quot;center&quot;&gt;&lt;b&gt;Top 10 Most Important Features&lt;/b&gt;&lt;br/&gt;&lt;img src=&quot;Outputs/Feature%20Importance%20Plot.png&quot; alt=&quot;Feature Importance Plot&quot; width=&quot;70%&quot;/&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+<table>
+  <tr>
+    <td align="center"><b>Model Performance Comparison</b></td>
+    <td align="center"><b>ROC Curve (Tuned XGBoost)</b></td>
+  </tr>
+  <tr>
+    <td><img src="Outputs/Model%20Comparison%20Bar%20Chart.png" alt="Model Comparison Bar Chart" width="100%"/></td>
+    <td><img src="Outputs/ROC%20Curve.png" alt="ROC Curve - Tuned XGBoost" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>Top 10 Most Important Features</b><br/><img src="Outputs/Feature%20Importance%20Plot.png" alt="Feature Importance Plot" width="70%"/></td>
+  </tr>
+</table>
+
+
+
 
 ## Repository Structure
 
